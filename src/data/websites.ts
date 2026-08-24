@@ -3,8 +3,6 @@ export interface HostedWebsite {
   url: string;
   description: string;
   created: string;
-  external?: boolean;
-  platform?: string;
 }
 
 export interface WebsiteCategory {
@@ -28,17 +26,13 @@ export const websiteCategories: WebsiteCategory[] = [
         name: 'Ashframe on YouTube',
         url: 'https://www.youtube.com/@ashframe-org',
         description: 'The official Ashframe YouTube channel.',
-        created: '07 Apr 2026',
-        external: true,
-        platform: 'YouTube'
+        created: '07 Apr 2026'
       },
       {
         name: 'Ashframe on GitHub',
         url: 'https://github.com/ashframe-org',
         description: 'The official Ashframe organisation and open-source projects.',
-        created: '24 Aug 2026',
-        external: true,
-        platform: 'GitHub'
+        created: '24 Aug 2026'
       }
     ]
   },
