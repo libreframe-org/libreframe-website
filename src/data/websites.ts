@@ -1,5 +1,3 @@
-export type WebsiteStatus = 'operational' | 'degraded' | 'maintenance' | 'unknown';
-
 export interface HostedWebsite {
   name: string;
   url: string;
@@ -7,7 +5,6 @@ export interface HostedWebsite {
   created: string;
   external?: boolean;
   platform?: string;
-  status: WebsiteStatus;
 }
 
 export interface WebsiteCategory {
@@ -25,8 +22,7 @@ export const websiteCategories: WebsiteCategory[] = [
         name: 'Ashframe Backups',
         url: 'https://backups.ashframe.net/',
         description: 'Public world saves, archives, and shared project files.',
-        created: '24 Aug 2026',
-        status: 'unknown'
+        created: '24 Aug 2026'
       },
       {
         name: 'Ashframe on YouTube',
@@ -34,8 +30,7 @@ export const websiteCategories: WebsiteCategory[] = [
         description: 'The official Ashframe YouTube channel.',
         created: '07 Apr 2026',
         external: true,
-        platform: 'YouTube',
-        status: 'unknown'
+        platform: 'YouTube'
       },
       {
         name: 'Ashframe on GitHub',
@@ -43,8 +38,7 @@ export const websiteCategories: WebsiteCategory[] = [
         description: 'The official Ashframe organisation and open-source projects.',
         created: '24 Aug 2026',
         external: true,
-        platform: 'GitHub',
-        status: 'unknown'
+        platform: 'GitHub'
       }
     ]
   },
@@ -55,29 +49,25 @@ export const websiteCategories: WebsiteCategory[] = [
         name: 'Cubyz Addons',
         url: 'https://addons.ashframe.net/',
         description: 'Add-ons and extensions for Cubyz.',
-        created: '14 Oct 2025',
-        status: 'unknown'
+        created: '14 Oct 2025'
       },
       {
         name: 'Cubyz Models',
         url: 'https://models.ashframe.net/',
         description: 'Models and assets for Cubyz.',
-        created: '04 Jul 2026',
-        status: 'unknown'
+        created: '04 Jul 2026'
       },
       {
         name: 'Cubyz Servers',
         url: 'https://servers.ashframe.net/',
         description: 'A server directory for Cubyz.',
-        created: '14 Oct 2025',
-        status: 'unknown'
+        created: '14 Oct 2025'
       },
       {
         name: 'Cubyz Creator',
         url: 'https://creator.ashframe.net/',
         description: 'Tools and resources for Cubyz creators.',
-        created: '29 Jun 2026',
-        status: 'unknown'
+        created: '29 Jun 2026'
       }
     ]
   }
