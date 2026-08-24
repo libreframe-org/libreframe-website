@@ -23,7 +23,7 @@ export const websiteCategories: WebsiteCategory[] = [
     websites: [
       {
         name: 'Ashframe on YouTube',
-        url: 'https://www.youtube.com/@Ashframe_Official',
+        url: 'https://www.youtube.com/@ashframe-org',
         description: 'The official Ashframe YouTube channel.',
         created: '07 Apr 2026',
         external: true,
