@@ -6,7 +6,7 @@ interface Props {
 }
 
 const { server } = Astro.props;
-const statusLabel = server.status === 'unknown' ? 'Monitoring not configured' : server.status === 'online' ? 'Live' : server.status;
+const statusLabel = server.status === 'online' ? 'Live' : server.status === 'unknown' ? 'Unknown' : server.status;
 ---
 
 <article class="server-panel">
@@ -17,11 +17,8 @@ const statusLabel = server.status === 'unknown' ? 'Monitoring not configured' : 
     <p class="description">{server.description}</p>
   </div>
   <dl class="server-meta">
-    <div><dt>Launched</dt><dd>{server.launched}</dd></div>
     <div><dt>Version</dt><dd>{server.version ?? '—'}</dd></div>
     <div><dt>Status</dt><dd class:list={["status", server.status]}><i></i>{statusLabel}</dd></div>
-    <div><dt>Uptime</dt><dd>{server.uptime ?? '—'}</dd></div>
-    <div><dt>Players</dt><dd>{server.players ?? '—'}</dd></div>
   </dl>
 </article>
 

@@ -8,7 +8,6 @@ export interface HostedWebsite {
   external?: boolean;
   platform?: string;
   status: WebsiteStatus;
-  uptime: string | null;
 }
 
 export interface WebsiteCategory {
@@ -29,8 +28,7 @@ export const websiteCategories: WebsiteCategory[] = [
         created: '07 Apr 2026',
         external: true,
         platform: 'YouTube',
-        status: 'unknown',
-        uptime: null
+        status: 'unknown'
       },
       {
         name: 'Ashframe on GitHub',
@@ -39,8 +37,7 @@ export const websiteCategories: WebsiteCategory[] = [
         created: '24 Aug 2026',
         external: true,
         platform: 'GitHub',
-        status: 'unknown',
-        uptime: null
+        status: 'unknown'
       }
     ]
   },
@@ -52,32 +49,28 @@ export const websiteCategories: WebsiteCategory[] = [
         url: 'https://addons.ashframe.net/',
         description: 'Add-ons and extensions for Cubyz.',
         created: '14 Oct 2025',
-        status: 'unknown',
-        uptime: null
+        status: 'unknown'
       },
       {
         name: 'Cubyz Models',
         url: 'https://models.ashframe.net/',
         description: 'Models and assets for Cubyz.',
         created: '04 Jul 2026',
-        status: 'unknown',
-        uptime: null
+        status: 'unknown'
       },
       {
         name: 'Cubyz Servers',
         url: 'https://servers.ashframe.net/',
         description: 'A server directory for Cubyz.',
         created: '14 Oct 2025',
-        status: 'unknown',
-        uptime: null
+        status: 'unknown'
       },
       {
         name: 'Cubyz Creator',
         url: 'https://creator.ashframe.net/',
         description: 'Tools and resources for Cubyz creators.',
         created: '29 Jun 2026',
-        status: 'unknown',
-        uptime: null
+        status: 'unknown'
       }
     ]
   }
