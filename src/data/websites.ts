@@ -22,6 +22,13 @@ export const websiteCategories: WebsiteCategory[] = [
     title: 'Ashframe',
     websites: [
       {
+        name: 'Ashframe Backups',
+        url: 'https://backups.ashframe.net/',
+        description: 'Public world saves, archives, and shared project files.',
+        created: '24 Aug 2026',
+        status: 'unknown'
+      },
+      {
         name: 'Ashframe on YouTube',
         url: 'https://www.youtube.com/@ashframe-org',
         description: 'The official Ashframe YouTube channel.',
