@@ -1,6 +1,6 @@
-# Ashframe
+# Libreframe
 
-The public website for Ashframe: private, independently run hosting for
+The public website for Libreframe: private, independently run hosting for
 websites, game servers, and services.
 
 ## Privacy
@@ -11,6 +11,5 @@ runtime service.
 
 ## Licence and branding
 
-The source code is available under the [MIT License](LICENSE). The Ashframe
-name and brand assets are excluded from that licence; see [BRAND.md](BRAND.md).
+The source code is available under the [MIT License](LICENSE).
 Third-party assets are recorded in [CREDITS.md](CREDITS.md).
