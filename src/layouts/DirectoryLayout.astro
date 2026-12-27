@@ -11,12 +11,12 @@ const { title, label, description } = Astro.props;
 const currentPath = Astro.url.pathname;
 ---
 
-<BaseLayout title={`${title} — Ashframe`} description={description}>
+<BaseLayout title={`${title} — Libreframe`} description={description}>
   <main class="directory">
     <header>
-      <a class="brand" href="/" aria-label="Ashframe home">
-        <img src="/images/ashframe-mark.svg" alt="" aria-hidden="true" />
-        <span>ASHFRAME</span>
+      <a class="brand" href="/" aria-label="Libreframe home">
+        <img src="/images/libreframe-mark.svg" alt="" aria-hidden="true" />
+        <span>LIBREFRAME</span>
       </a>
       <nav class="site-nav" aria-label="Project directories">
         <a href="/websites" class:list={{ active: currentPath === '/websites' }}>Websites</a>
@@ -31,7 +31,7 @@ const currentPath = Astro.url.pathname;
       <div class="rule"></div>
       <slot />
     </section>
-    <footer class="directory-footer"><span>ASHFRAME © {new Date().getFullYear()}</span><span>PRIVATELY OPERATED · OPEN SOURCE WHERE POSSIBLE</span><a href="https://github.com/ashframe-org" target="_blank" rel="noopener noreferrer">GitHub ↗</a></footer>
+    <footer class="directory-footer"><span>LIBREFRAME © {new Date().getFullYear()}</span><span>PRIVATELY OPERATED · OPEN SOURCE WHERE POSSIBLE</span><a href="https://github.com/Minhoquinha/libreframe-website" target="_blank" rel="noopener noreferrer">GitHub ↗</a></footer>
   </main>
 </BaseLayout>
 

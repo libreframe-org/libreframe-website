@@ -4,8 +4,8 @@ import WebsitePanel from '../components/WebsitePanel.astro';
 import { websiteCategories } from '../data/websites';
 ---
 
-<DirectoryLayout title="Hosted websites" label="Ashframe projects" description="Websites hosted and maintained by Ashframe.">
-  <p class="intro">Websites hosted and maintained by Ashframe.</p>
+<DirectoryLayout title="Hosted websites" label="Libreframe projects" description="Websites hosted and maintained by Libreframe.">
+  <p class="intro">Websites hosted and maintained by Libreframe.</p>
   <div class="directory-list">
     {websiteCategories.map((category) => (
       <section class="category" aria-labelledby={`category-${category.title}`}>
