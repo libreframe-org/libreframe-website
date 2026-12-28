@@ -11,3 +11,6 @@ dist/
 # Editor and operating-system files
 .DS_Store
 .vscode/
+
+# Other
+nogit/
