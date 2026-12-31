@@ -1,0 +1,46 @@
+:root
+{
+	--bgpagecol: #f5f0d0;
+	--bgboxcol: #ffff99;
+	--bordercol: #333;
+	--accentcol: #ffcc00;
+	--textcol: #222;
+	--textcol2: #555;
+}
+
+*
+{
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+body
+{
+	background: var(--bgpagecol);
+	font-family: system-ui, sans-serif;
+	line-height: 1.5;
+	color: var(--textcol);
+}
+
+a
+{
+	color: inherit;
+}
+
+.box
+{
+	background: var(--bgpagecol);
+	border: 3px solid var(--bordercol);
+	padding: 1rem;
+	margin-bottom: 1rem;
+}
+
+.box-header
+{
+	background: var(--accentcol);
+	border: 3px solid var(--bordercol);
+	padding: 0.5rem 1rem;
+	font-weight: bold;
+	text-align: center;
+}

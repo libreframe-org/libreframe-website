@@ -1,0 +1,92 @@
+---
+// Sidebar.astro
+
+const currentPath = Astro.url.pathname;
+---
+
+<nav class="sidebar">
+	<ul class="nav-list">
+		<li><a href="/" class:list={["nav-item", { current: currentPath === "/" }]}>
+			Home
+		</a></li>
+		<li><a href="/about" class:list={["nav-item", { current: currentPath === "/about" }]}>
+			About
+		</a></li>
+		<li><a href="/blog" class:list={["nav-item", { current: currentPath === "/blog" }]}>
+			Blog
+		</a></li>
+	</ul>
+	
+	<!-- Section -->
+	<div class="nav-group">
+		<h3 class="nav-section">Community</h3>
+		<ul class="nav-list">
+			<li><a href="https://hub.example.com" class="nav-item external" target="_blank" rel="noopener">
+				Cula
+			</a></li>
+			<li><a href="https://hub.example.com" class="nav-item external" target="_blank" rel="noopener">
+				Addons
+			</a></li>
+			<li><a href="https://hub.example.com" class="nav-item external" target="_blank" rel="noopener">
+				Servers
+			</a></li>
+			<li><a href="https://hub.example.com" class="nav-item external" target="_blank" rel="noopener">
+				Forum
+			</a></li>
+		</ul>
+	</div>
+</nav>
+
+<style>
+	.sidebar
+	{
+		background: var(--bgpagecol);
+		padding: 1rem;
+		border-right: 3px solid var(--bordercol);
+	}
+
+	.nav-list
+	{
+		list-style: none;
+		margin: 0;
+		padding: 0;
+	}
+	
+	.nav-group
+	{
+		margin-top: 1.5rem;
+	}
+
+	.nav-item
+	{
+		display: block;
+		padding: 0.6rem 1rem;
+		border: 2px solid var(--bordercol);
+		margin-bottom: 0.4rem;
+		text-decoration: none;
+		border-radius: 10px;
+		background: linear-gradient(to bottom, #ffffcc, var(--bgboxcol));
+		box-shadow: inset 0 1px 0 rgba(255,255,255,0.7), 0 2px 4px rgba(0,0,0,0.12);
+	}
+
+	.nav-item.current
+	{
+		background: var(--accentcol);
+		font-weight: bold;
+	}
+
+	.nav-item:hover
+	{
+		background: linear-gradient(to bottom, #ffffaa 0%, #ffff66 100%);
+	}
+
+	.nav-section
+	{
+		margin-top: 1.2rem;
+		font-size: 0.85rem;
+		text-transform: uppercase;
+		color: var(--textcol2);
+		margin: 0 0 0.5rem 0.3rem;
+		font-weight: 600;
+	}
+</style>
