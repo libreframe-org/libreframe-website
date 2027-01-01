@@ -16,8 +16,10 @@ const { title = "Libreframe" } = Astro.props;
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<title>{title} — Libreframe</title>
 	</head>
-	<body>
-		<div class="page-shell">
+	<body><div class="page-shell">
+		<Header />
+		
+		<div class="content-area">
 			<Sidebar />
 			<main class="main-content">
 				<slot />
@@ -25,31 +27,30 @@ const { title = "Libreframe" } = Astro.props;
 		</div>
 		
 		<Footer />
-	</body>
+	</div></body>
 </html>
 <style>
 	.page-shell
 	{
 		display: flex;
-		flex-direction: collumn;
+		flex-direction: column;
 		min-height: 100vh;
 		max-width: 1100px;
 		margin: 1rem auto;
 		border: 4px solid var(--bordercol);
-		background: var(--bgboxcol);
+		background: white;
 	}
 
 	.content-area
 	{
 		display: grid;
-		grid-template-columns: 220px 1fr;
+		grid-template-columns: 280px 1fr;
 		flex: 1;
 	}
 
 	.main-content
 	{
-		padding: 1.5rem;
+		padding: 1rem;
 		background: var(--bgboxcol);
-		border-left: 3px solid var(--bordercol);
 	}
 </style>

@@ -12,6 +12,9 @@ const currentPath = Astro.url.pathname;
 		<li><a href="/about" class:list={["nav-item", { current: currentPath === "/about" }]}>
 			About
 		</a></li>
+		<li><a href="/faq" class:list={["nav-item", { current: currentPath === "/faq" }]}>
+			FAQ
+		</a></li>
 		<li><a href="/blog" class:list={["nav-item", { current: currentPath === "/blog" }]}>
 			Blog
 		</a></li>
@@ -40,9 +43,9 @@ const currentPath = Astro.url.pathname;
 <style>
 	.sidebar
 	{
-		background: var(--bgpagecol);
 		padding: 1rem;
 		border-right: 3px solid var(--bordercol);
+		background: var(--bgpagecol);
 	}
 
 	.nav-list
@@ -77,7 +80,7 @@ const currentPath = Astro.url.pathname;
 
 	.nav-item:hover
 	{
-		background: linear-gradient(to bottom, #ffffaa 0%, #ffff66 100%);
+		background: var(--hovercol);
 	}
 
 	.nav-section

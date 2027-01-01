@@ -1,11 +1,11 @@
 # Libreframe
 
-The public website for Libreframe: private, independently run hosting for
-websites, game servers, and services.
+Libreframe is a community project built to host different tools for Cubyz, 
+a 3D voxel sandbox game with many outstanding features written in Zig.
 
 ## Privacy
 
-The public site uses no analytics, advertising pixels, cookies, or behavioural
+This website uses no analytics, advertising pixels, cookies, or behavioural
 tracking. It is built as a static Astro site with no database or visitor-facing
 runtime service.
 
